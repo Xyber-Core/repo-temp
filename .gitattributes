@@ -1,0 +1,29 @@
+# ==========================================
+# GitHub Linguist - Language Detection
+# ==========================================
+
+# Web development
+*.html linguist-detectable=true
+*.htm linguist-detectable=true
+*.css linguist-detectable=true
+*.js linguist-detectable=true
+*.mjs linguist-detectable=true
+*.cjs linguist-detectable=true
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+
+# Data formats and handling
+*.json linguist-detectable=true
+*.py linguist-detectable=true
+*.sql linguist-detectable=true
+*.csv linguist-detectable=true
+
+# GitHub Actions
+*.yml linguist-detectable=true
+
+# Academic documents
+*.pdf linguist-documentation=true
+*.doc linguist-documentation=true
+*.docx linguist-documentation=true
+*.ppt linguist-documentation=true
+*.pptx linguist-documentation=true
